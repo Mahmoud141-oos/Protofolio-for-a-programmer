@@ -1,0 +1,152 @@
+.hero-section {
+    color: white;
+    padding: 270px 0;
+    background: #000;
+    cursor: none;
+}
+
+.right-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.right-section p {
+    color: #f87765;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.right-section p span {
+    color: white;
+}
+
+.right-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+.right-section h4 {
+    color: #cbcbcb;
+}
+
+.right-section button {
+    padding: 5px 15px;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    color: #fff;
+    background: #f87765;
+    margin-top: 25px;
+    transition: all 0.2s ease-in-out;
+}
+
+.right-section button:hover {
+    scale: 1.1;
+    background: #7b7b7b40;
+    border: 2px #f87765 solid;
+    cursor: none;
+}
+
+.left-section {
+    position: relative;
+    overflow: hidden;
+    height: 400px;
+}
+
+.hero-animation {
+    position: absolute;
+    top: -55px;
+    left: -200px;
+    width: 200%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* media queries */
+
+@media (max-width: 1400px) {
+    .hero-animation {
+        top: -30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero-section {
+        padding-top: 150px;
+    }
+
+    .hero-animation {
+        width: 150%;
+        top: 0;
+        left: -100px;
+    }
+
+    .right-section p {
+        font-size: 0.6rem;
+    }
+
+    .right-section p span {
+        color: white;
+    }
+
+    .right-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .right-section h4 {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 991px) {
+    .hero-animation {
+        width: 180%;
+        top: 30px;
+        left: -100px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding-top: 100px;
+    }
+
+    .hero-animation {
+        width: 150%;
+        left: -130px;
+    }
+}
+
+@media (max-width: 580px) {
+    .hero-section {
+        padding-bottom: 10px;
+    }
+
+    .right-section button:hover {
+        scale: 0.9;
+    }
+}
+
+@media (max-width: 455px) {
+    .hero-section {
+        padding-top: 80px;
+    }
+
+    .hero-animation {
+        left: -100px;
+    }
+
+    .right-section h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 350px) {
+    .hero-animation {
+        left: -80px;
+    }
+
+}

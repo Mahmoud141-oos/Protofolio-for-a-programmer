@@ -1,0 +1,62 @@
+.webflow-section {
+    background: #000;
+    color: #fff;
+    min-height: 60vh;
+}
+
+.webflow-section .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.webflow-section .container .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 25px;
+}
+
+.webflow-section .container .row .col {
+    flex: 1 1 calc(33.333% - 25px);
+    max-width: calc(33.333% - 25px);
+    background: #34201d;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100%;
+}
+
+.webflow-section .container .row .col:nth-child(2) {
+    justify-content: space-between;
+}
+
+.info-webflow-section {
+    text-align: center;
+}
+
+.info-webflow-section h6 {
+    color: #f87765;
+}
+
+.img-webflow-section img {
+    width: 100%;
+    height: auto;
+}
+
+.discription-webflow-section {
+    color: #cdcdcd;
+}
+
+/* ✅ Responsive */
+@media (max-width: 900px) {
+    .webflow-section .container .row .col {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}

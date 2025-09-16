@@ -1,0 +1,77 @@
+.latest-builds-section {
+    width: 100%;
+    height: 60vh;
+    background: #000;
+}
+
+.latest-builds-section .container {
+    margin-bottom: 80px;
+    padding-top: 50px;
+}
+
+.latest-builds-section .container h1 {
+    color: #fff;
+}
+
+.view-projects {
+    margin-left: 10px;
+    color: #f87765;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+/* slider css */
+
+.swiper {
+    width: 95%;
+    height: 30vh;
+}
+
+.swiper-slide {
+    height: 90%;
+}
+
+.swiper-slide img {
+    border-radius: 10px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* تغيير النقاط العادية */
+.swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: #5f4046bc;
+    opacity: 1;
+    margin: 0 4px !important;
+}
+
+.swiper-pagination-bullet:hover {
+    cursor: none;
+}
+
+/* تغيير النقطة النشطة */
+.swiper-pagination-bullet-active {
+    /* لون النقطة النشطة */
+    background: #f87765;
+    /* تكبير النقطة النشطة */
+    transform: scale(1.2);
+}
+
+@media (max-width: 992px) {
+    .swiper-pagination-bullet-active {
+        transform: scale(1.1);
+    }
+
+}
+
+@media (max-width: 768px) {
+    .swiper-pagination-bullet {
+        width: 8px;
+        height: 8px;
+        margin: 0 2px !important;
+    }
+}

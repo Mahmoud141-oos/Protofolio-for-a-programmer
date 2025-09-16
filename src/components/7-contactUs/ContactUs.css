@@ -1,0 +1,10 @@
+.custom-placeholder::placeholder {
+    color: white;
+    /* اللون اللي انت عايزه */
+    opacity: 1;
+    /* علشان اللون يبان */
+}
+
+button:hover {
+    background-color: #5e3829;
+}
